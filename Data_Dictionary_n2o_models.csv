@@ -1,0 +1,30 @@
+Spreadsheet tab,Element or value display name,Description,Data type,Character length,Acceptable values,Required?,Accepts null value?,Notes
+daily_n2o,year,Year of simulation or observation,INTEGER,4,1993-2015,Yes,No,
+daily_n2o,doy,Day of year,INTEGER,255,1-366,Yes,No,
+daily_n2o,field_site,Indicates whether observed data came from Arlington or Marshfield,VARCHAR,255,Arlington | Marshfield,Yes,No,
+daily_n2o,crop_system,Crop rotation and management system being simulated and observed,VARCHAR,255,cs1 | cs2 | cs4 | bric | brsf | 134n | cont,Yes,No,"cs1= continuous corn, cs2= corn-soybean with reduced tillage, cs4=alfalfa-alfalfa-alfalfa-corn, cont = continuous corn with no manure & no fertilizer, 134n = continuous corn with 134 kg N ha-1 fertilizer, brsf = continuous corn with broadcast manure (no incorporation), bric = continuous corn with broadcast manure (same-day incorporation)"
+daily_n2o,crop,Crop being simulated and observed,VARCHAR,255,corn | soybean | dsa | alf1 | alf2,Yes,No,"dsa=alfalfa in the seeding year, alf1= is the year after the seeding year, alf2= is the second year after the seeding year."
+daily_n2o,vswc_sim,Simulated volumetric soil water content (cm3 cm-3),FLOAT,255,N/A,No,Yes,
+daily_n2o,stemp_sim,Simulated soil temperature at 0-15cm depth (°C ),FLOAT,255,N/A,No,Yes,
+daily_n2o,n2o_sim,Simulated daily nitrous oxide flux (kg N2O-N ha-1 day-1),FLOAT,255,N/A,No,Yes,
+daily_n2o,n2o_obs,Observed daily nitrous oxide flux (kg N2O-N ha-1 day-1),FLOAT,255,N/A,No,Yes,
+daily_n2o,vswc_obs,Observed volumetric soil water content (cm3 cm-3),FLOAT,255,N/A,No,Yes,
+daily_n2o,stemp_obs,Observed soil temperature at 0-15cm depth (°C ),FLOAT,255,N/A,No,Yes,
+daily_n2o,model,Indicates model used to simulate crop system.,VARCHAR,255,DNDC | EPIC | DayCent | Ensemble,Yes,No,"Ensemble=mean of the output of DayCent, DNDC and EPIC models"
+daily_n2o,cal-val,Indicates whether data were used for model calibration or validation,VARCHAR,255,Calibration | Validation,Yes,No,"Rows with ""NA"" were used for model spin-up"
+growing_season_n2o,year,Year of simulation or observation,INTEGER,4,2005-2015,Yes,No,
+growing_season_n2o,field_site,Indicates whether observed data came from Arlington or Marshfield,VARCHAR,255,Arlington | Marshfield,Yes,No,
+growing_season_n2o,crop-system,Crop rotation and management system being simulated and observed,VARCHAR,255,cs1 | cs2 | cs4 | bric | brsf | 134n | cont,Yes,No,"cs1= continuous corn, cs2= corn-soybean with reduced tillage, cs4=alfalfa-alfalfa-alfalfa-corn, cont = continuous corn with no manure & no fertilizer, 134n = continuous corn with 340 kg N ha-1 fertilizer, brsf = continuous corn with broadcast manure (no incorporation), bric = continuous corn with broadcast manure (same-day incorporation)"
+growing_season_n2o,crop,Crop being simulated and observed,VARCHAR,255,corn | soybean | alfalfa,Yes,No,
+growing_season_n2o,cal_val,Indicates whether data were used for model calibration or validation,VARCHAR,255,Calibration | Validation,Yes,No,
+growing_season_n2o,simulated,"Simulated soil nitrous oxide flux, kg N2O-N/ha for the entire growing season",FLOAT,255,N/A,No,Yes,
+growing_season_n2o,observed,"Observed soil nitrous oxide flux, kg N2O-N/ha for the entire growing season",FLOAT,255,N/A,No,Yes,
+growing_season_n2o,model_used,Indicates model used to simulate crop system.,VARCHAR,255,DNDC | EPIC | DayCent | Ensemble,Yes,No,"Ensemble=mean of the output of DayCent, DNDC and EPIC models"
+annual_crop_yield,year,Year of simulation or observation,INTEGER,4,2005-2015,Yes,No,
+annual_crop_yield,crop,Crop being simulated and observed,VARCHAR,255,corn | soybean | dsa | alf1 | alf2,Yes,No,"""dsa"" is alfalfa in the seeding year; ""alf1"" is the year after the seeding year; ""alf2"" is the second year after the seeding year."
+annual_crop_yield,crop_system,Crop rotation and management system being simulated and observed,VARCHAR,255,cs1 | cs2 | cs4 | bric | brsf | 134n | cont,Yes,No,"cs1= continuous corn, cs2= corn-soybean with reduced tillage, cs4=alfalfa-alfalfa-alfalfa-corn, cont = continuous corn with no manure & no fertilizer, 134n = continuous corn with 120 kg N ha-1 fertilizer, brsf = continuous corn with broadcast manure (no incorporation), bric = continuous corn with broadcast manure (same-day incorporation)"
+annual_crop_yield,cal_val,Indicates whether data were used for model calibration or validation,VARCHAR,255,Calibration | Validation,Yes,No,
+annual_crop_yield,field_site,Indicates whether observed data came from Arlington or Marshfield,VARCHAR,255,Arlington | Marshfield,Yes,No,
+annual_crop_yield,sim,Simulated crop yield; kg dry matter / ha,FLOAT,255,N/A,No,Yes,"Dry matter is grain for corn and soybeans, biomass for alfalfa"
+annual_crop_yield,obs,Observed crop yield; kg dry matter / ha,FLOAT,255,N/A,No,Yes,"Dry matter is grain for corn and soybeans, biomass for alfalfa"
+annual_crop_yield,model_used,Indicates model used to simulate crop system.,VARCHAR,255,DNDC | EPIC | DayCent | Ensemble,Yes,No,"Ensemble is the mean of the output of DayCent, DNDC and EPIC models"
